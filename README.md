@@ -41,8 +41,9 @@ A growing collection of beginner-friendly Python exercises. The current programs
 
 <div align="center">
 
-<img src="./profile/stats.svg" alt="Amir's GitHub statistics" height="170" />
-<img src="./profile/top-langs.svg" alt="Most used languages" height="170" />
+<a href="https://github.com/4mir4mini"><img src="https://img.shields.io/github/followers/4mir4mini?style=for-the-badge&logo=github&label=Followers" alt="GitHub followers" /></a>
+<a href="https://github.com/4mir4mini?tab=stars"><img src="https://img.shields.io/github/stars/4mir4mini?style=for-the-badge&logo=github&label=Stars" alt="GitHub stars" /></a>
+<a href="https://github.com/4mir4mini/python-tutorial"><img src="https://img.shields.io/badge/Top_language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Most used language" /></a>
 
 <img src="https://streak-stats.demolab.com/?user=4mir4mini&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
 
