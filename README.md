@@ -55,5 +55,3 @@ My [Python Tutorial](https://github.com/4mir4mini/python-tutorial) repository is
   <a href="https://t.me/Amir_Hekson"><img src="https://img.shields.io/badge/Telegram-Amir__Hekson-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
   <a href="https://www.instagram.com/amir_hekson/"><img src="https://img.shields.io/badge/Instagram-amir__hekson-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
-
-<sub>Layout inspired by <a href="https://github.com/rahuldkjain/rahuldkjain">Rahul's GitHub profile README</a>.</sub>
