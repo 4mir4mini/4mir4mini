@@ -23,9 +23,9 @@ I enjoy building things, learning new tools, and sharing what I make.
 
 <div align="center">
 
-![Amir's GitHub stats](https://github-readme-stats.vercel.app/api?username=4mir4mini&show_icons=true&hide_border=true&theme=transparent)
+![Amir's GitHub stats](./profile/stats.svg)
 
-![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=4mir4mini&layout=compact&hide_border=true&theme=transparent)
+![Most used languages](./profile/top-langs.svg)
 
 ![GitHub streak](https://streak-stats.demolab.com/?user=4mir4mini&hide_border=true&theme=transparent)
 
